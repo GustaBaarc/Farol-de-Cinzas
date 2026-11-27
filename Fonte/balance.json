@@ -1,0 +1,213 @@
+{
+  "chama": 6,
+  "max_chama": 10,
+  "desgaste": 1,
+  "reacender": 2,
+  "luz_queima": 2,
+  "cinza_queima": 1,
+  "limiar": 3,
+  "penumbra": 2,
+  "vida": [
+    18,
+    22
+  ],
+  "mao": [
+    3,
+    3,
+    4,
+    5
+  ],
+  "salas": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "precos": [
+    2,
+    3,
+    4
+  ],
+  "recompensa": 3,
+  "forja": 2,
+  "piso": [
+    0,
+    3,
+    5,
+    7
+  ],
+  "cura": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "bonus": [
+    0,
+    0,
+    1,
+    2
+  ],
+  "luz_forno": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "observatorio": [
+    0,
+    3,
+    2,
+    1
+  ],
+  "noites": [
+    {
+      "nome": "Vigia das Marés",
+      "arte": 0,
+      "hp": 18,
+      "padroes": [
+        [
+          {
+            "acao": "golpe",
+            "alvo": 0,
+            "valor": 4
+          }
+        ],
+        [
+          {
+            "acao": "golpe",
+            "alvo": 1,
+            "valor": 5
+          }
+        ]
+      ]
+    },
+    {
+      "nome": "Cervo de Sal",
+      "arte": 1,
+      "hp": 22,
+      "padroes": [
+        [
+          {
+            "acao": "golpe",
+            "alvo": 0,
+            "valor": 6
+          },
+          {
+            "acao": "golpe",
+            "alvo": 1,
+            "valor": 4
+          }
+        ],
+        [
+          {
+            "acao": "golpe",
+            "alvo": 0,
+            "valor": 5
+          },
+          {
+            "acao": "golpe",
+            "alvo": 1,
+            "valor": 5
+          }
+        ]
+      ]
+    },
+    {
+      "nome": "Sineiro de Lodo",
+      "arte": 2,
+      "hp": 25,
+      "padroes": [
+        [
+          {
+            "acao": "roubo",
+            "alvo": 0,
+            "valor": 2
+          },
+          {
+            "acao": "golpe",
+            "alvo": 1,
+            "valor": 5
+          }
+        ],
+        [
+          {
+            "acao": "golpe",
+            "alvo": 0,
+            "valor": 5
+          },
+          {
+            "acao": "roubo",
+            "alvo": 0,
+            "valor": 1
+          }
+        ]
+      ]
+    },
+    {
+      "nome": "Vigia Encharcado",
+      "arte": 0,
+      "hp": 28,
+      "padroes": [
+        [
+          {
+            "acao": "golpe",
+            "alvo": 1,
+            "valor": 5
+          },
+          {
+            "acao": "golpe",
+            "alvo": 0,
+            "valor": 4
+          }
+        ],
+        [
+          {
+            "acao": "extincao",
+            "alvo": 0,
+            "valor": 1
+          },
+          {
+            "acao": "golpe",
+            "alvo": 0,
+            "valor": 6
+          }
+        ]
+      ]
+    },
+    {
+      "nome": "Guardião do Pavio",
+      "arte": 3,
+      "hp": 33,
+      "padroes": [
+        [
+          {
+            "acao": "extincao",
+            "alvo": 0,
+            "valor": 2
+          },
+          {
+            "acao": "golpe",
+            "alvo": 0,
+            "valor": 6
+          }
+        ],
+        [
+          {
+            "acao": "golpe",
+            "alvo": 1,
+            "valor": 6
+          },
+          {
+            "acao": "extincao",
+            "alvo": 0,
+            "valor": 2
+          }
+        ]
+      ]
+    }
+  ],
+  "folego": 3
+}

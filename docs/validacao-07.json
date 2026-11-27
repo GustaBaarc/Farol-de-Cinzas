@@ -1,0 +1,164 @@
+{
+  "cartas": {
+    "Alambique lunar": {
+      "queima": 120,
+      "recebidas": 177,
+      "uso": 226
+    },
+    "Bagas de vigília": {
+      "queima": 42,
+      "recebidas": 52,
+      "uso": 86
+    },
+    "Carvão branco": {
+      "queima": 115,
+      "recebidas": 144,
+      "uso": 156
+    },
+    "Corte serrilhado": {
+      "queima": 2394,
+      "recebidas": 413,
+      "uso": 159
+    },
+    "Escudo sentinela": {
+      "queima": 16,
+      "recebidas": 39,
+      "uso": 27
+    },
+    "Esporos verdes": {
+      "queima": 2078,
+      "recebidas": 107,
+      "uso": 3446
+    },
+    "Estilhaço negro": {
+      "queima": 1450,
+      "recebidas": 478,
+      "uso": 66
+    },
+    "Fungo de brasa": {
+      "queima": 98,
+      "recebidas": 98,
+      "uso": 4
+    },
+    "Grampo dourado": {
+      "queima": 69,
+      "recebidas": 78,
+      "uso": 65
+    },
+    "Guarda de barro": {
+      "queima": 722,
+      "recebidas": 234,
+      "uso": 5114
+    },
+    "Lanterna de vigia": {
+      "queima": 275,
+      "recebidas": 331,
+      "uso": 711
+    },
+    "Lírio de fuligem": {
+      "queima": 4,
+      "recebidas": 4,
+      "uso": 1
+    },
+    "Musgo medicinal": {
+      "queima": 645,
+      "recebidas": 110,
+      "uso": 3869
+    },
+    "Máscara fendida": {
+      "queima": 325,
+      "recebidas": 343,
+      "uso": 15
+    },
+    "Pavio de junco": {
+      "queima": 318,
+      "recebidas": 336,
+      "uso": 488
+    },
+    "Pinça da forja": {
+      "queima": 33,
+      "recebidas": 36,
+      "uso": 0
+    },
+    "Raiz do sino": {
+      "queima": 239,
+      "recebidas": 254,
+      "uso": 273
+    },
+    "Raiz faminta": {
+      "queima": 1269,
+      "recebidas": 323,
+      "uso": 2781
+    },
+    "Ressonância": {
+      "queima": 66,
+      "recebidas": 76,
+      "uso": 0
+    },
+    "Seiva dourada": {
+      "queima": 24,
+      "recebidas": 32,
+      "uso": 41
+    },
+    "Som do bastião": {
+      "queima": 45,
+      "recebidas": 51,
+      "uso": 0
+    },
+    "Tomar a frente": {
+      "queima": 1146,
+      "recebidas": 235,
+      "uso": 2062
+    },
+    "Vagem estalante": {
+      "queima": 45,
+      "recebidas": 56,
+      "uso": 5
+    },
+    "Última dose": {
+      "queima": 1285,
+      "recebidas": 312,
+      "uso": 922
+    }
+  },
+  "chama_media": 7.49812821712681,
+  "ciclos": 12822,
+  "ciclos_medios": 12.822,
+  "derrotas": {
+    "A Chama se apagou.": 477,
+    "A dupla ficou sem técnicas.": 129,
+    "Bruxa do Brejo caiu.": 5
+  },
+  "expedicoes": 1000,
+  "fim": 701000,
+  "inicio": 700001,
+  "noites_vencidas": [
+    1000,
+    1000,
+    1000,
+    930,
+    389
+  ],
+  "salas": {
+    "Cisterna": {
+      "compras": 1414
+    },
+    "Estufa": {
+      "compras": 527
+    },
+    "Fornalha": {
+      "compras": 1368
+    },
+    "Observatório": {
+      "compras": 1412
+    },
+    "Oficina": {
+      "compras": 603
+    },
+    "Refúgio": {
+      "compras": 1428
+    }
+  },
+  "taxa": 38.9,
+  "vitorias": 389
+}

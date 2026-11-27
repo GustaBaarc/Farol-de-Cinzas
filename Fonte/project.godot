@@ -1,0 +1,20 @@
+config_version=5
+
+[application]
+config/name="Farol de Cinzas"
+config/version="0.7"
+run/main_scene="res://Mesa.tscn"
+config/features=PackedStringArray("4.4")
+
+[display]
+window/size/viewport_width=1200
+window/size/viewport_height=790
+window/size/window_width_override=1128
+window/size/window_height_override=743
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/size/resizable=true
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.043,0.086,0.09,1)

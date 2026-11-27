@@ -1,0 +1,502 @@
+{
+  "cards": [
+    {
+      "name": "Corte serrilhado",
+      "owner": 1,
+      "family": "Cacos",
+      "use": "4 de dano · abre brecha",
+      "burn": "6 de dano · 2 sangramento · abre brecha",
+      "basic": {
+        "hit": 4,
+        "gap": 1
+      },
+      "fire": {
+        "hit": 6,
+        "bleed": 2,
+        "gap": 1
+      },
+      "nivel": 1,
+      "id": 0,
+      "sala": 1,
+      "arte": "tecnica0",
+      "custo": 1
+    },
+    {
+      "name": "Tomar a frente",
+      "owner": 1,
+      "family": "Barro",
+      "use": "5 de guarda · intercepta",
+      "burn": "9 de guarda · intercepta",
+      "basic": {
+        "block": 5,
+        "cover": 1
+      },
+      "fire": {
+        "block": 9,
+        "cover": 1
+      },
+      "nivel": 1,
+      "id": 1,
+      "sala": 1,
+      "arte": "tecnica1",
+      "custo": 1
+    },
+    {
+      "name": "Estilhaço negro",
+      "owner": 1,
+      "family": "Cacos",
+      "use": "5 de dano",
+      "burn": "8 de dano · 1 sangramento",
+      "basic": {
+        "hit": 5
+      },
+      "fire": {
+        "hit": 8,
+        "bleed": 1
+      },
+      "nivel": 1,
+      "id": 2,
+      "sala": 1,
+      "arte": "tecnica2",
+      "custo": 1
+    },
+    {
+      "name": "Guarda de barro",
+      "owner": 1,
+      "family": "Barro",
+      "use": "6 de guarda",
+      "burn": "10 de guarda",
+      "basic": {
+        "block": 6
+      },
+      "fire": {
+        "block": 10
+      },
+      "nivel": 1,
+      "id": 3,
+      "sala": 1,
+      "arte": "tecnica3",
+      "custo": 1
+    },
+    {
+      "name": "Esporos verdes",
+      "owner": 0,
+      "family": "Veneno",
+      "use": "3 veneno",
+      "burn": "5 veneno",
+      "basic": {
+        "poison": 3
+      },
+      "fire": {
+        "poison": 5
+      },
+      "nivel": 1,
+      "id": 4,
+      "sala": 0,
+      "arte": "tecnica4",
+      "custo": 1
+    },
+    {
+      "name": "Última dose",
+      "owner": 0,
+      "family": "Veneno",
+      "use": "3 de dano · brecha +4",
+      "burn": "5 de dano · brecha +7",
+      "basic": {
+        "hit": 3,
+        "combo": 4
+      },
+      "fire": {
+        "hit": 5,
+        "combo": 7
+      },
+      "nivel": 1,
+      "id": 5,
+      "sala": 0,
+      "arte": "tecnica5",
+      "custo": 1
+    },
+    {
+      "name": "Musgo medicinal",
+      "owner": 0,
+      "family": "Raízes",
+      "use": "cura 4",
+      "burn": "cura 7",
+      "basic": {
+        "heal": 4
+      },
+      "fire": {
+        "heal": 7
+      },
+      "nivel": 1,
+      "id": 6,
+      "sala": 0,
+      "arte": "tecnica6",
+      "custo": 1
+    },
+    {
+      "name": "Raiz faminta",
+      "owner": 0,
+      "family": "Raízes",
+      "use": "3 de dano · cura 2",
+      "burn": "5 de dano · cura 4",
+      "basic": {
+        "hit": 3,
+        "heal": 2
+      },
+      "fire": {
+        "hit": 5,
+        "heal": 4
+      },
+      "nivel": 1,
+      "id": 7,
+      "sala": 0,
+      "arte": "tecnica7",
+      "custo": 1
+    },
+    {
+      "name": "Seiva dourada",
+      "owner": 0,
+      "family": "Veneno",
+      "use": "2 de guarda · cura 3",
+      "burn": "4 de guarda · cura 5",
+      "basic": {
+        "heal": 3,
+        "block": 2
+      },
+      "fire": {
+        "heal": 5,
+        "block": 4
+      },
+      "nivel": 2,
+      "id": 8,
+      "sala": 0,
+      "arte": "tecnica8",
+      "custo": 1
+    },
+    {
+      "name": "Ressonância",
+      "owner": 1,
+      "family": "Cacos",
+      "use": "4 de dano · 1 sangramento",
+      "burn": "6 de dano · 3 sangramento",
+      "basic": {
+        "hit": 4,
+        "bleed": 1
+      },
+      "fire": {
+        "hit": 6,
+        "bleed": 3
+      },
+      "nivel": 2,
+      "id": 9,
+      "sala": 1,
+      "arte": "tecnica9",
+      "custo": 2
+    },
+    {
+      "id": 10,
+      "name": "Pavio de junco",
+      "owner": 0,
+      "family": "Pavios",
+      "sala": 1,
+      "nivel": 1,
+      "basic": {
+        "light": 1,
+        "hit": 2
+      },
+      "fire": {
+        "light": 1,
+        "hit": 5
+      },
+      "use": "2 de dano · +1 Chama",
+      "burn": "5 de dano · +1 Chama",
+      "arte": "tecnica10",
+      "custo": 1
+    },
+    {
+      "id": 11,
+      "name": "Raiz do sino",
+      "owner": 0,
+      "family": "Raízes",
+      "sala": 0,
+      "nivel": 1,
+      "basic": {
+        "hit": 2,
+        "combo": 5
+      },
+      "fire": {
+        "hit": 4,
+        "combo": 8
+      },
+      "use": "2 de dano · brecha +5",
+      "burn": "4 de dano · brecha +8",
+      "arte": "tecnica11",
+      "custo": 1
+    },
+    {
+      "id": 12,
+      "name": "Fungo de brasa",
+      "owner": 0,
+      "family": "Veneno",
+      "sala": 0,
+      "nivel": 1,
+      "basic": {
+        "poison": 2,
+        "ash": 1,
+        "extra_poison": 3
+      },
+      "fire": {
+        "poison": 4,
+        "ash": 1,
+        "extra_poison": 4
+      },
+      "use": "2 veneno · 1 Cinza: +3 veneno",
+      "burn": "4 veneno · 1 Cinza: +4 veneno",
+      "arte": "tecnica12",
+      "custo": 1
+    },
+    {
+      "id": 13,
+      "name": "Alambique lunar",
+      "owner": 0,
+      "family": "Seivas",
+      "sala": 3,
+      "nivel": 1,
+      "basic": {
+        "hit": 4,
+        "light": 1
+      },
+      "fire": {
+        "hit": 6,
+        "light": 2
+      },
+      "use": "4 de dano · +1 Chama",
+      "burn": "6 de dano · +2 Chama",
+      "arte": "tecnica13",
+      "custo": 2
+    },
+    {
+      "id": 14,
+      "name": "Bagas de vigília",
+      "owner": 0,
+      "family": "Raízes",
+      "sala": 4,
+      "nivel": 1,
+      "basic": {
+        "heal": 5
+      },
+      "fire": {
+        "heal": 8,
+        "block": 3
+      },
+      "use": "cura 5",
+      "burn": "3 de guarda · cura 8",
+      "arte": "tecnica14",
+      "custo": 1
+    },
+    {
+      "id": 15,
+      "name": "Lírio de fuligem",
+      "owner": 0,
+      "family": "Veneno",
+      "sala": 0,
+      "nivel": 3,
+      "basic": {
+        "poison": 3,
+        "combo": 6
+      },
+      "fire": {
+        "poison": 5,
+        "combo": 8
+      },
+      "use": "3 veneno · brecha +6",
+      "burn": "5 veneno · brecha +8",
+      "arte": "tecnica15",
+      "custo": 2
+    },
+    {
+      "id": 16,
+      "name": "Vagem estalante",
+      "owner": 0,
+      "family": "Esporos",
+      "sala": 0,
+      "nivel": 2,
+      "basic": {
+        "hit": 4,
+        "poison": 2
+      },
+      "fire": {
+        "hit": 6,
+        "poison": 4
+      },
+      "use": "4 de dano · 2 veneno",
+      "burn": "6 de dano · 4 veneno",
+      "arte": "tecnica16",
+      "custo": 1
+    },
+    {
+      "id": 17,
+      "name": "Carvão branco",
+      "owner": 1,
+      "family": "Pavios",
+      "sala": 2,
+      "nivel": 1,
+      "basic": {
+        "hit": 3,
+        "light": 1
+      },
+      "fire": {
+        "hit": 6,
+        "light": 2
+      },
+      "use": "3 de dano · +1 Chama",
+      "burn": "6 de dano · +2 Chama",
+      "arte": "tecnica17",
+      "custo": 1
+    },
+    {
+      "id": 18,
+      "name": "Máscara fendida",
+      "owner": 1,
+      "family": "Cacos",
+      "sala": 1,
+      "nivel": 1,
+      "basic": {
+        "gap": 1,
+        "hit": 3
+      },
+      "fire": {
+        "gap": 1,
+        "bleed": 2,
+        "hit": 4
+      },
+      "use": "3 de dano · abre brecha",
+      "burn": "4 de dano · 2 sangramento · abre brecha",
+      "arte": "tecnica18",
+      "custo": 1
+    },
+    {
+      "id": 19,
+      "name": "Escudo sentinela",
+      "owner": 1,
+      "family": "Barro",
+      "sala": 1,
+      "nivel": 2,
+      "basic": {
+        "block": 7,
+        "cover": 1
+      },
+      "fire": {
+        "block": 11,
+        "cover": 1
+      },
+      "use": "7 de guarda · intercepta",
+      "burn": "11 de guarda · intercepta",
+      "arte": "tecnica19",
+      "custo": 2
+    },
+    {
+      "id": 20,
+      "name": "Pinça da forja",
+      "owner": 1,
+      "family": "Cacos",
+      "sala": 2,
+      "nivel": 2,
+      "basic": {
+        "hit": 3,
+        "ash": 1,
+        "extra_hit": 5
+      },
+      "fire": {
+        "hit": 5,
+        "ash": 1,
+        "extra_hit": 7
+      },
+      "use": "3 de dano · 1 Cinza: +5 dano",
+      "burn": "5 de dano · 1 Cinza: +7 dano",
+      "arte": "tecnica20",
+      "custo": 1
+    },
+    {
+      "id": 21,
+      "name": "Lanterna de vigia",
+      "owner": 1,
+      "family": "Pavios",
+      "sala": 1,
+      "nivel": 1,
+      "basic": {
+        "block": 4,
+        "light": 1
+      },
+      "fire": {
+        "block": 7,
+        "light": 2
+      },
+      "use": "4 de guarda · +1 Chama",
+      "burn": "7 de guarda · +2 Chama",
+      "arte": "tecnica21",
+      "custo": 1
+    },
+    {
+      "id": 22,
+      "name": "Som do bastião",
+      "owner": 1,
+      "family": "Barro",
+      "sala": 3,
+      "nivel": 2,
+      "basic": {
+        "hit": 3,
+        "bleed": 2
+      },
+      "fire": {
+        "hit": 6,
+        "bleed": 3
+      },
+      "use": "3 de dano · 2 sangramento",
+      "burn": "6 de dano · 3 sangramento",
+      "arte": "tecnica22",
+      "custo": 2
+    },
+    {
+      "id": 23,
+      "name": "Grampo dourado",
+      "owner": 1,
+      "family": "Cacos",
+      "sala": 5,
+      "nivel": 1,
+      "basic": {
+        "heal": 3,
+        "block": 4
+      },
+      "fire": {
+        "heal": 5,
+        "block": 7
+      },
+      "use": "4 de guarda · cura 3",
+      "burn": "7 de guarda · cura 5",
+      "arte": "tecnica23",
+      "custo": 1
+    }
+  ],
+  "starter": [
+    [
+      4,
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ]
+  ],
+  "heroes": [
+    "Bruxa do Brejo",
+    "Oleiro do Luto"
+  ]
+}

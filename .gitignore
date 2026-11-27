@@ -1,0 +1,5 @@
+Fonte/.godot/
+.godot/
+*.tmp
+*.log
+export_credentials.cfg

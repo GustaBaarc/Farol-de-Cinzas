@@ -1,0 +1,11 @@
+FAROL DE CINZAS 0.7 — MANUAL RÁPIDO
+
+Extraia o pacote e abra Farol de Cinzas.exe ao lado do PCK.
+
+Arraste a carta até o inimigo para atacar, até um aliado para curar ou proteger, ou até o braseiro para queimá-la. A queima consome a cópia e concede luz e Cinza. Soltar fora de um alvo válido cancela o gesto.
+
+A mão divide 3 de Fôlego por turno. A intenção do inimigo aparece sobre a cabeça dele. Passe o mouse nos símbolos junto às barras de vida para ler os efeitos ativos. Encerrar turno permite que o inimigo execute a intenção.
+
+Esc pausa. F11 alterna tela cheia. Também é possível clicar na carta e depois no alvo.
+
+Os controles completos, os testes e o procedimento de exportação estão em README.md.
